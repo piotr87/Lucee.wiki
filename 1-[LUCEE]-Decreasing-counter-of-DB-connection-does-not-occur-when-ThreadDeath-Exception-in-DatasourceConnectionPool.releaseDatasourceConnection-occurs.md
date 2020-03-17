@@ -1,0 +1,1 @@
+we can see that in block synchronized we don't have finally block
